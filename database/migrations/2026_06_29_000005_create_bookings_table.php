@@ -17,8 +17,10 @@ return new class extends Migration
             $table->string('guest_name', 100);
             $table->string('guest_phone', 20);
             $table->dateTime('check_in_time');
+            $table->dateTime('expected_check_out');
             $table->dateTime('check_out_time')->nullable();
             $table->enum('duration_selected', ['full_time', '10_hours']);
+            $table->integer('duration_qty')->default(1);
             $table->string('payment_method', 50);
             $table->integer('total_price');
             $table->timestamps();

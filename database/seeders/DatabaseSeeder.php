@@ -128,8 +128,10 @@ class DatabaseSeeder extends Seeder
                 'guest_name' => 'Budi Santoso',
                 'guest_phone' => '081234567890',
                 'check_in_time' => now()->subHours(5),
+                'expected_check_out' => now()->subHours(5)->addHours(10),
                 'check_out_time' => null,
                 'duration_selected' => '10_hours',
+                'duration_qty' => 1,
                 'payment_method' => 'Cash',
                 'total_price' => 140000, // Tipe B 10h weekday price
                 'created_at' => now(),
@@ -140,8 +142,10 @@ class DatabaseSeeder extends Seeder
                 'guest_name' => 'Siti Aminah',
                 'guest_phone' => '089876543210',
                 'check_in_time' => now()->subDays(2),
+                'expected_check_out' => now()->subDays(2)->addDays(1),
                 'check_out_time' => now()->subDays(1),
                 'duration_selected' => 'full_time',
+                'duration_qty' => 1,
                 'payment_method' => 'Transfer Bank',
                 'total_price' => 150000, // Tipe A full time weekday
                 'created_at' => now(),
